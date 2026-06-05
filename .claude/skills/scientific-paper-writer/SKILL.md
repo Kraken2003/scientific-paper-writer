@@ -1,3 +1,8 @@
+---
+name: scientific-paper-writer
+description: Write computational materials science research papers in the exact voice of ML-driven materials discovery authors. Use when drafting or editing the paper. Covers title construction, abstract architecture (7-component), introduction paragraphs, results/discussion patterns, methods conventions, and full section templates for venues like npj Computational Materials and Digital Discovery.
+---
+
 # SKILL: Computational Materials Science Research Paper Writing
 ## Exact Replication of Author Voice — ML-Driven Materials Discovery
 
